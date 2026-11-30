@@ -1,0 +1,56 @@
+{
+  "puzzleNo": 49,
+  "date": "2026-12-01",
+  "patch": "7.41",
+  "hero": {
+    "id": 16,
+    "key": "sand_king",
+    "name": "Sand King"
+  },
+  "role": {
+    "pos": 2,
+    "label": "Mid"
+  },
+  "tournament": {
+    "leagueId": 19719,
+    "name": "The International 2026",
+    "stage": "Group Stage"
+  },
+  "hints": {
+    "allies": [
+      16,
+      91,
+      33,
+      123,
+      155
+    ],
+    "enemies": [
+      54,
+      74,
+      135,
+      100,
+      9
+    ],
+    "result": "loss",
+    "durationSec": 3153,
+    "player": {
+      "name": "Xm",
+      "team": "Vici Gaming"
+    },
+    "priceBands": [
+      "2000-3500",
+      "2000-3500",
+      "4500-5500",
+      "4500-5500",
+      "3500-4500",
+      "2000-3500"
+    ]
+  },
+  "match": {
+    "matchId": 8946690366,
+    "radiantTeam": "LGD Gaming",
+    "direTeam": "Vici Gaming",
+    "playerSide": "dire"
+  },
+  "answer": "PxlGUVdJEAwPU15EXloYGBsQCwlfYVVRFBcHABlNHUEWUgEbRgAQU0tVQV5cSBIdGEBQCQc3X1ESCAccAQpQHEoYX1wdQF4YQVhbQExCbUpFUEhQG0hAEFNfVWFTThMIHAQGCEkVH0APX0sSCBRPXV1CVEJOW1cBQEgYRllfU35UUQ8KAwoECBlOHxhZVUsUFxNQQVFSUWtSDQwDZVBRQBQBE0ZEXVRpUVpGWFYCAAVPGlYTWUhJEwAWWwURDF9AEh4UWVhfSGNUWRYDV1JXDU9t"
+}
