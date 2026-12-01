@@ -1,0 +1,56 @@
+{
+  "puzzleNo": 50,
+  "date": "2026-12-02",
+  "patch": "7.41",
+  "hero": {
+    "id": 29,
+    "key": "tidehunter",
+    "name": "Tidehunter"
+  },
+  "role": {
+    "pos": 3,
+    "label": "Offlane"
+  },
+  "tournament": {
+    "leagueId": 19719,
+    "name": "The International 2026",
+    "stage": "Group Stage"
+  },
+  "hints": {
+    "allies": [
+      29,
+      30,
+      6,
+      49,
+      9
+    ],
+    "enemies": [
+      138,
+      106,
+      96,
+      123,
+      112
+    ],
+    "result": "loss",
+    "durationSec": 2947,
+    "player": {
+      "name": "Collapse",
+      "team": "Team Spirit"
+    },
+    "priceBands": [
+      "0-2000",
+      "2000-3500",
+      "2000-3500",
+      "2000-3500",
+      "3500-4500",
+      "2000-3500"
+    ]
+  },
+  "match": {
+    "matchId": 8948151326,
+    "radiantTeam": "Team Resilience",
+    "direTeam": "Team Spirit",
+    "playerSide": "dire"
+  },
+  "answer": "PxlGUVdJEAwPQVpMQ1dlV18LFhcYHhJGX0BUYUhTEAADAVwfSEEQW1dPDwsQQFFVX2pDCAMdX0ASHhRZWF9IY1dZFwpdVlVHHksQXUhIEBcSUFZcXg9ASBhGWV9TflRRDwoDCAcCGU4fGFlVSxQXE1FUU15VW1VGTkZOW11XZUhSEBcBBA4DTUgZRlFXSRAMD1NeTFNZZV5ZCgU7WFNCEBoPRVtAVWFfVhJeUFQNBU0eTQ9aV1QSCBhdUQoGO1VUb19fSVBBDxwQTlxdATEBWRAKAAEdA09w"
+}
