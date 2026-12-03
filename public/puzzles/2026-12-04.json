@@ -1,0 +1,56 @@
+{
+  "puzzleNo": 52,
+  "date": "2026-12-04",
+  "patch": "7.41",
+  "hero": {
+    "id": 73,
+    "key": "alchemist",
+    "name": "Alchemist"
+  },
+  "role": {
+    "pos": 1,
+    "label": "Carry"
+  },
+  "tournament": {
+    "leagueId": 19719,
+    "name": "The International 2026",
+    "stage": "Group Stage"
+  },
+  "hints": {
+    "allies": [
+      73,
+      5,
+      59,
+      129,
+      79
+    ],
+    "enemies": [
+      12,
+      21,
+      128,
+      100,
+      123
+    ],
+    "result": "loss",
+    "durationSec": 2446,
+    "player": {
+      "name": "skiter",
+      "team": "Team Falcons"
+    },
+    "priceBands": [
+      "0-2000",
+      "4500-5500",
+      "2000-3500",
+      "3500-4500",
+      "4500-5500",
+      "5500+"
+    ]
+  },
+  "match": {
+    "matchId": 8942993144,
+    "radiantTeam": "Team Falcons",
+    "direTeam": "LGD Gaming",
+    "playerSide": "radiant"
+  },
+  "answer": "PxlGUVdJEAwPQVpMQ1FlV10LFhcYHhJGX0BUYUhTFgABA10fSEEQW1dPDwsQX1FQU1RcBwdGFhBEW1tIYldOEg4CAgsZTh8YWVVLFBcTUEFZWlEXHkYWDVdXY1dVDwsDHQIBRxlJRgkBQxAKEFRBUFFGb19TW1U7AAVIEBwQQkRcV35VVxgPA1ZaVkceSxBdSEgQFxJVSUZTEQ4QGB4SRl9AVGFIUxYABARQWxkWSRJZU1QTCA9dXlVZXgoLFhgeEkZfQFRhSFMWAAcCXFsZZw=="
+}
