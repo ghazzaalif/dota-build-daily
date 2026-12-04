@@ -1,0 +1,56 @@
+{
+  "puzzleNo": 53,
+  "date": "2026-12-05",
+  "patch": "7.41",
+  "hero": {
+    "id": 19,
+    "key": "tiny",
+    "name": "Tiny"
+  },
+  "role": {
+    "pos": 1,
+    "label": "Carry"
+  },
+  "tournament": {
+    "leagueId": 19719,
+    "name": "The International 2026",
+    "stage": "Group Stage"
+  },
+  "hints": {
+    "allies": [
+      19,
+      58,
+      120,
+      36,
+      79
+    ],
+    "enemies": [
+      155,
+      123,
+      131,
+      16,
+      91
+    ],
+    "result": "loss",
+    "durationSec": 2895,
+    "player": {
+      "name": "skiter",
+      "team": "Team Falcons"
+    },
+    "priceBands": [
+      "0-2000",
+      "2000-3500",
+      "2000-3500",
+      "3500-4500",
+      "2000-3500",
+      "2000-3500"
+    ]
+  },
+  "match": {
+    "matchId": 8944764687,
+    "radiantTeam": "Iron Wing",
+    "direTeam": "Team Falcons",
+    "playerSide": "dire"
+  },
+  "answer": "PxlGUVdJEAwPQV1aVUdlQUEBAwBJEBwQQkRcV35VVhgPB11TGRZJEllTVBMID1VWUlpsFwMGSFcSHhRZWF9IY1BZFwlcV11HHksQXUhIEBcSV1ZcXQ9ASBhGWV9TflRRDwoECgALGU4fGFlVSxQXE1BBUVZRalgNDANlUFFAFAETRkRdUGlQUEZYVQ8AAU8aVhNZSEkXABdaChQNSW1DRVlfVRABEkFTWFY3BwcYCAIDARhMHlYSXl9MEV5AA1ZbXV9TX25RTEBQGBkREAsJX2FVURQXAwQYCUhn"
+}
