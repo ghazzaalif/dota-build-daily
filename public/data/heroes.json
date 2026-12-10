@@ -1518,6 +1518,16 @@
     "typicalPos": 1,
     "aliases": []
   },
+  "150": {
+    "id": 150,
+    "key": "bex",
+    "name": "Bex",
+    "img": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bex.png",
+    "attr": "int",
+    "attackType": "ranged",
+    "typicalPos": 3,
+    "aliases": []
+  },
   "155": {
     "id": 155,
     "key": "largo",
